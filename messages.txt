@@ -130,3 +130,7 @@
 #TOMORROW_NICE_GIRL بكرة جو حلو (بنات)
 بكرة الجو حلو يا {اسم}، نامي بدري واستغليه 😌
 بكرة يوم غسيل وخروج يا {اسم}، متضيعيهوش في النوم 🧺
+
+#UPDATE
+6
+https://github.com/mohfawzy397-cmd/arsad-messages/releases/latest/download/app-debug.apk
