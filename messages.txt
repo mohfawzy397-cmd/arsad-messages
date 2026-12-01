@@ -761,4 +761,4 @@
 https://github.com/mohfawzy397-cmd/arsad-messages/releases/latest/download/app-debug.apk
 
 #ANNOUNCE
-في انطوزتك يا {اسم}  ❤️
+أهلًا وسهلًا يا {اسم}  ❤️
