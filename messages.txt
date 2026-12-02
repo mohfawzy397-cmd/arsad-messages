@@ -757,7 +757,7 @@
 تصبحي على خير يا {اسم}، بكرة يوم جميل زيك ✨
 
 #UPDATE
-6
+7
 https://github.com/mohfawzy397-cmd/arsad-messages/releases/latest/download/app-debug.apk
 
 #ANNOUNCE
