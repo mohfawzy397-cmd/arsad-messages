@@ -1253,4 +1253,4 @@
 https://github.com/mohfawzy397-cmd/arsad-messages/releases/download/v10/app-debug.apk
 
 #ANNOUNCE
-أهلًا وسهلًا يا {اسم}  ❤️
+نوّرت يا {اسم} ❤️
