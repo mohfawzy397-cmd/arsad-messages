@@ -865,8 +865,8 @@
 يا {اسم} بكرة جو وسط، ووسط ده عايز احتياطات 🫶
 
 #UPDATE
-13
-https://github.com/mohfawzy397-cmd/arsad-messages/releases/download/v8/app-debug.apk
+14
+https://github.com/mohfawzy397-cmd/arsad-messages/releases/download/v9/app-debug.apk
 
 #ANNOUNCE
 أهلًا وسهلًا يا {اسم}  ❤️
