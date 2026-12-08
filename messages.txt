@@ -1369,8 +1369,8 @@
 ربنا يجعل طريقك كله سهل ومفروش خير، ويرجّعك لحضني سليمة 🤍
 
 #UPDATE
-17
-https://github.com/mohfawzy397-cmd/arsad-messages/releases/download/v17/app-debug.apk
+19
+https://github.com/mohfawzy397-cmd/arsad-messages/releases/download/v19/app-debug.apk
 
 #ANNOUNCE
 نوّرت يا {اسم} ❤️
