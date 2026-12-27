@@ -1368,9 +1368,15 @@
 يارب يرزقك الستر والصحة والرضا، ويفرّحني بيك في كل حال 🕌
 ربنا يجعل طريقك كله سهل ومفروش خير، ويرجّعك لحضني سليمة 🤍
 
+#NEW
+تحكم كامل في الراوتر
+متابعة الماتشات والمباريات والدوريات
+متابعة أسعار الذهب والفضة والصاغة
+حاسبة أسعار الذهب
+
 #UPDATE
-52
-https://github.com/mohfawzy397-cmd/arsad-messages/releases/latest/download/app-debug.apk
+107
+https://arsad-dl.arsad-mama.workers.dev/app-debug.apk
 
 #ANNOUNCE
 نوّرت يا {اسم} ❤️
